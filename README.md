@@ -6,7 +6,13 @@
 
 > A comprehensive cloud-based data analysis platform for mining frequent itemsets and generating association rules from grocery store transaction data.
 
-## 🎯 Overview
+## � Live Demo
+
+🚀 **[Try the Interactive Dashboard](https://grocery-data-analysis.streamlit.app/)** - Explore the Streamlit app hosted on Streamlit Cloud!
+
+---
+
+## �🎯 Overview
 
 This project demonstrates end-to-end data pipeline architecture integrating multiple cloud platforms (GCP, Azure Databricks, Delta Lake) with advanced analytics algorithms. It performs frequent itemset mining using **Apriori** and **FP-Growth** algorithms to uncover customer purchasing patterns.
 
