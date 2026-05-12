@@ -2,11 +2,11 @@
 # MAGIC %md 
 # MAGIC By
 # MAGIC
-# MAGIC Name: Mukul Aggarwal
+# MAGIC Name: Avisweta
 # MAGIC
-# MAGIC Email: msd23007@iiitl.ac.in
+# MAGIC Email: msd25001@iiitl.ac.in
 # MAGIC
-# MAGIC Enrolment Number: MSD23007
+# MAGIC Enrolment Number: MSD25001
 # MAGIC
 
 # COMMAND ----------
@@ -24,8 +24,8 @@
 jdbcHostname = "34.72.112.128"
 jdbcPort = 3306
 jdbcDatabase = "grocery_data"
-jdbcUsername = "Mukul"
-jdbcPassword = "Aesl$775"
+jdbcUsername = "Avisweta"
+jdbcPassword = "07052003@"
 
 # COMMAND ----------
 
